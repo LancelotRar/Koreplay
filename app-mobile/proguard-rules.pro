@@ -333,3 +333,9 @@
 -keep class com.fongmi.legado.LegadoInteraction** { *; }
 -keep class com.fongmi.legado.LegadoImageRequest { *; }
 -keep class com.github.catvod.** { *; }
+
+# jar 爬虫动态加载的 WebDAV 依赖（FishDrive 等）及 SimpleXML 反射模型
+-keep class com.thegrizzlylabs.sardineandroid.** { *; }
+-dontwarn com.thegrizzlylabs.sardineandroid.**
+-keep class org.simpleframework.xml.** { *; }
+-dontwarn org.simpleframework.xml.**

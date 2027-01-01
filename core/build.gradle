@@ -87,6 +87,10 @@ dependencies {
 
     api 'com.squareup.okhttp3:okhttp:3.12.11'
     api 'com.squareup.okio:okio:2.8.0'
+    // jar 爬虫（如 FishDrive 的 WebDAV）直接引用宿主的 Sardine；沿用宿主 OkHttp 3.12.11
+    api('com.github.thegrizzlylabs:sardine-android:0.9') {
+        exclude group: 'com.squareup.okhttp3'
+    }
     api 'com.google.code.gson:gson:2.10.1'
     api 'com.squareup.picasso:picasso:2.71828'
     api 'com.github.bumptech.glide:glide:4.16.0'
